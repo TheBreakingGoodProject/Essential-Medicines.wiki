@@ -6,6 +6,8 @@ In Stage II, we want to investigate and identify any other important life events
 
 You can join today and start contributing to E$$ENTIAL MEDICINE$. All you have to do is [click here](https://redcap.sydney.edu.au/surveys/index.php?s=4WDFKF8PJM) and follow the instructions in the form.
 
+Want to learn more about what we are doing an why we are looking for this information? Head to the Circle of Life page on the [Breaking Good website](https://www.breakinggoodproject.com/circle-of-life) or read about about the research in a blog post by Kym Scroggie - [Cycloserine is available, but is it accessible?](https://www.breakinggoodproject.com/blog/2020/6/22/cycloserine-is-available-but-is-it-accessible)
+
 ### 26 June 2020 - Stage I is now complete!
 
 Thanks to your commitment and hard work, we have now finalised the first stage of data collection on the anti-infection essential medicines! :tada::confetti_ball:
