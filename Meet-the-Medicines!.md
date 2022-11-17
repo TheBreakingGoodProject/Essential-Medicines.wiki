@@ -9,7 +9,7 @@ All the files and information for completing this task can be found in the share
 1. 	Download the PowerPoint template titled ‘[Video_Template](https://drive.google.com/file/d/1rcFOQ3CirHY2Uk2Zm0nEc5vydOb0hyQz/view?usp=sharing)’ from the G-Drive folder
 2. 	Select a colour scheme in the ‘Design’ tab.
 3. 	Fill in your colour choice in the ‘[MTM workflow](https://docs.google.com/spreadsheets/d/1Xa6eGQ8iflo5m-N6hRiI6TacwML3EXrins6zBYJh7uc/edit?usp=sharing)’ excel file in the G-Drive folder. This will be needed for Kymberley to create the chemical structure image.
-4. 	Fill the text in the template for the essential medicine you have chosen. The information for the medicines is in the ‘[MTM Information Sheet](https://docs.google.com/spreadsheets/d/17EqRmZJVGXlHL7Yg8VWwhLVOR3xvYFYxreQQo8poAUA/edit?usp=sharing)’ in the G-Drive folder.
+4. 	Fill the text in the template for the essential medicine you have chosen. The information for the medicines is in the ['Medicines Information Folder'](https://drive.google.com/drive/folders/160LbjgsbcDBpK72V9HyYkwG3pKpccZc_?usp=sharing)’ in the G-Drive folder.
 5. 	Scan through the[ icon list](https://drive.google.com/file/d/1se70o-V1CsSuNBPS_qCnosSWKG5KgdGw/view?usp=sharing) and select which icons you would like to use in your video.
 6. 	Create the images and insert into the PowerPoint template.
 7. 	Play around with the timings and animations until you are happy.
